@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2fbff">
-  <meta name="description" content="ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.23 สำหรับ Mac Apple Silicon พร้อมวิธีติดตั้งและข้อจำกัด">
+  <meta name="description" content="ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.24 สำหรับ Mac Apple Silicon พร้อมวิธีติดตั้งและข้อจำกัด">
   <meta property="og:title" content="ดาวน์โหลด Public Preview · ClawDeck">
-  <meta property="og:description" content="ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.23 สำหรับ Mac Apple Silicon พร้อมวิธีติดตั้งและข้อจำกัด">
+  <meta property="og:description" content="ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.24 สำหรับ Mac Apple Silicon พร้อมวิธีติดตั้งและข้อจำกัด">
   <meta property="og:image" content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp">
   <title>ดาวน์โหลด Public Preview · ClawDeck</title>
   <link rel="icon" type="image/png" href="assets/brand/clawdeck-logo-transparent.png">
@@ -27,17 +27,17 @@
       <div class="frame">
         <div class="section-intro">
           <h1 class="page-title" id="install-title">ดาวน์โหลดและเปิดใช้บน Mac</h1>
-          <p>ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.23 สำหรับ Apple Silicon รวมตัวช่วยเขียนคำสั่ง/setup workspace กับฐาน Chief, Agent Services และคิวงานรุ่นใหม่ไว้ในแพ็กเกจเดียว</p>
+          <p>ดาวน์โหลด ClawDeck Public Preview 0.1.0-dev.24 สำหรับ Apple Silicon รวมตัวช่วยเขียนคำสั่ง/setup workspace กับฐาน Chief, Agent Services และคิวงานรุ่นใหม่ไว้ในแพ็กเกจเดียว</p>
         </div>
         <div class="download-layout">
           <div>
             <h2 class="resource-subtitle">เลือกรุ่นให้ตรงกับงาน</h2>
-            <p>dev.23 รวมฐานสถาปัตยกรรมและฟีเจอร์จากรุ่นทดลอง dev.22 พร้อมตัวช่วยคำสั่ง/setup ของ public dev.8 แล้ว ดู <a href="setup.html">วิธีใช้และผลทดสอบ</a></p>
+            <p>dev.24 ปรับการร่างคำสั่งให้ตรงกับ scope และโหมด Chief/manual พร้อมตรวจขอบเขตก่อนบันทึก ใช้ thClaws มาตรฐาน0.159.0 แยกตามเดิม ไม่มี fork ในแพ็กเกจ ดู <a href="setup.html">วิธีใช้และผลทดสอบ</a></p>
             <dl class="release-facts">
-              <div><dt>ดาวน์โหลดได้</dt><dd>Public Preview 0.1.0-dev.23 · <time datetime="2026-12-12">12 ธันวาคม 2026</time></dd></div>
+              <div><dt>ดาวน์โหลดได้</dt><dd>Public Preview 0.1.0-dev.24 · <time datetime="2026-12-12">12 ธันวาคม 2026</time></dd></div>
               <div><dt>เครื่องที่รองรับ</dt><dd>Mac ชิป Apple Silicon · macOS 13 ขึ้นไป</dd></div>
-              <div><dt>สิ่งที่ต้องเตรียม</dt><dd>thClaws แยกสำหรับรันบอต และโมเดลบนเครื่องหรือบัญชีผู้ให้บริการ</dd></div>
-              <div><dt>สิ่งใหม่ในรุ่นนี้</dt><dd>รวม Chief/Agent Services, policy, เครื่องมือและหลักฐานของผู้ช่วย, การตรวจรับฉบับงาน, คิวสนทนาและ Stop/recovery พร้อมตัวช่วยคำสั่ง/API/CLI/setup</dd></div>
+              <div><dt>สิ่งที่ต้องเตรียม</dt><dd>thClaws official universal0.159.0 แยกสำหรับรันบอต และโมเดลบนเครื่องหรือบัญชีผู้ให้บริการ</dd></div>
+              <div><dt>สิ่งใหม่ในรุ่นนี้</dt><dd>แก้ Instructions/runtime scope, สร้างร่างใหม่เมื่อเปลี่ยน Chief/manual และรับ optional history receipt ฝั่ง ClawDeck; มาตรฐานยังไม่มี native lease/save receipt นี้</dd></div>
             </dl>
             <div class="actions"><a class="text-link" href="https://github.com/BBM-Co-ORG/getClawDeck/releases">ประวัติรุ่นทั้งหมด</a><a class="text-link" href="start.html">คู่มืองานแรกสำหรับ Preview</a></div>
           </div>
@@ -45,13 +45,13 @@
             <h2 class="resource-subtitle">ClawDeck Preview สำหรับ Apple Silicon</h2>
             <p>DMG รวม Python แล้ว หากต้องการรันบอต ให้ติดตั้ง thClaws แยกไว้ใน <code>/Applications</code></p>
             <div class="actions">
-              <a class="button" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.23/ClawDeck-0.1.0-dev.23-Apple-Silicon.dmg">ดาวน์โหลด ClawDeck (.dmg)</a>
-              <a class="text-link" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.23">รายละเอียดรุ่นและ SHA-256</a>
-              <a class="text-link" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.23/SHA256SUMS.txt">ไฟล์ SHA256SUMS.txt</a>
+              <a class="button" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.24/ClawDeck-0.1.0-dev.24-Apple-Silicon.dmg">ดาวน์โหลด ClawDeck (.dmg)</a>
+              <a class="text-link" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.24">รายละเอียดรุ่นและ SHA-256</a>
+              <a class="text-link" href="https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.24/SHA256SUMS.txt">ไฟล์ SHA256SUMS.txt</a>
             </div>
           </div>
         </div>
-        <p class="release-checksum">SHA-256 ของ DMG dev.23: <code>c4393231247a6718f06e716147b7912ed5066e06630ca5234499436c9dc62c71</code></p>
+        <p class="release-checksum">SHA-256 ของ DMG dev.24: <code>4e6184b166a93ecf3b8c44e93b79496395ea191000b4d18cdc8b13e5ee91ca25</code></p>
         <div class="setup-layout">
           <div>
             <h2 class="resource-subtitle">ติดตั้งและเปิดครั้งแรก</h2>

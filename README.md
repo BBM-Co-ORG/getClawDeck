@@ -15,11 +15,15 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 - [คลังคำสั่งตัวอย่าง](templates/prompts/) ใช้คัดลอกไปส่งให้บอตที่คุณมีอยู่แล้ว
 - [เดโมการตรวจรับไฟล์](https://bbm-co-org.github.io/getClawDeck/#demo) บันทึกจาก UI รุ่น `998c269` ใช้ไฟล์และข้อมูล QA สมมติ
 
-## ให้ AI ช่วย setup และปรับคำสั่ง · Public Preview dev.23
+## ให้ AI ช่วย setup และปรับคำสั่ง · Public Preview dev.24
 
 [คู่มือ setup ด้วย AI พร้อมภาพ](https://bbm-co-org.github.io/getClawDeck/setup.html) อธิบายการใช้ Codex CLI / model `default` ผ่าน login ในเครื่อง: เลือกต้นแบบ → ตอบคำถาม 1–3 ข้อ → ตรวจแก้ Workspace Instructions และ Soul/Instructions ของบอตครบทีม → บันทึก รวมถึงการปรับคำสั่งพื้นที่/บอตเดิมด้วย diff เลือกรับเป็นรายส่วนและประวัติรุ่น
 
-ทดสอบครบขั้นตอนผ่าน UI ด้วย Codex จริงและข้อมูลสมมติแล้ววันที่ 12 ธันวาคม 2026; Codex และ Claude Code ผ่านการเขียน/ปรับคำสั่งด้วย login จริงด้วย ฟีเจอร์นี้รวมใน DMG Public Preview dev.23 แล้ว ดู [บันทึกสถานะและขอบเขตผลทดสอบ](docs/work/WORK-20261212-unified-preview-dev23.md) ซอร์สแอปอยู่ใน repo สำหรับผู้ได้รับสิทธิ์ทดลอง การตั้งค่า provider/model ผูกกับ workspace ไม่เปลี่ยนโมเดลทำงานของบอต
+ทดสอบครบขั้นตอนผ่าน UI ด้วย Codex จริงและข้อมูลสมมติแล้ววันที่ 12 ธันวาคม 2026; Codex และ Claude Code ผ่านการเขียน/ปรับคำสั่งด้วย login จริงด้วย ฟีเจอร์นี้รวมใน DMG Public Preview dev.24 แล้ว ดู [บันทึกสถานะและขอบเขตผลทดสอบ](docs/work/WORK-20261212-unified-preview-dev23.md) ซอร์สแอปอยู่ใน repo สำหรับผู้ได้รับสิทธิ์ทดลอง การตั้งค่า provider/model ผูกกับ workspace ไม่เปลี่ยนโมเดลทำงานของบอต
+
+## รุ่น dev.24 · ใช้ runtime มาตรฐาน
+
+ปรับ scope และการร่างตาม Chief/manual พร้อม optional history receipt ฝั่ง ClawDeck ใช้ official thClaws0.159.0 แยกตามเดิม ไม่บรรจุ fork และไม่อ้างว่าแก้ native lease/history durability แล้ว ดู [ขอบเขตรุ่น](docs/work/WORK-20261212-standard-preview-dev24.md)
 
 ## รุ่นรวมฐานสถาปัตยกรรม dev.23
 
@@ -30,7 +34,7 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
-- **แอป ClawDeck Public Preview 0.1.0-dev.23** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.23/ClawDeck-0.1.0-dev.23-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.23) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
+- **แอป ClawDeck Public Preview 0.1.0-dev.24** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.24/ClawDeck-0.1.0-dev.24-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.24) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
 - **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
 
 [ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/getClawDeck/download.html)
@@ -65,4 +69,4 @@ ClawDeck ไม่ได้สร้างโมเดล AI เอง และ
 
 ## ClawDeck Academy ภาษาไทย
 
-[Academy](academy.html) เป็นหลักสูตรเริ่มจากศูนย์ 8 บท มีตัวอย่างโจทย์คัดลอกได้ ผลที่ควรเห็น แบบฝึกหัดและเกณฑ์ตรวจสำเร็จ รวมโครงงานใช้ทีมสร้างคู่มือและเว็บ ภาพ QA ระบุวันที่/ข้อมูลสมมติ และแยก candidate Instructions fixes ออกจาก DMG dev.23 ที่เผยแพร่แล้ว [บันทึกงาน](docs/work/WORK-20261212-academy-th.md) ระบุผลตรวจและสิ่งที่ยังต้องทดลองกับคนจริง
+[Academy](academy.html) เป็นหลักสูตรเริ่มจากศูนย์ 8 บท มีตัวอย่างโจทย์คัดลอกได้ ผลที่ควรเห็น แบบฝึกหัดและเกณฑ์ตรวจสำเร็จ รวมโครงงานใช้ทีมสร้างคู่มือและเว็บ ภาพ QA ระบุวันที่/ข้อมูลสมมติ และระบุการแก้ Instructions ที่รวมใน dev.24 แล้ว พร้อมรักษาวันที่/ข้อจำกัดของภาพและตัวอย่างเดิม [บันทึกงาน](docs/work/WORK-20261212-academy-th.md) ระบุผลตรวจและสิ่งที่ยังต้องทดลองกับคนจริง
