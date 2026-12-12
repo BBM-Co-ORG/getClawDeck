@@ -62,3 +62,7 @@ ClawDeck ไม่ได้สร้างโมเดล AI เอง และ
 ## สัญญาอนุญาต
 
 โค้ด ClawDeck ใช้ [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) ฟอนต์ที่ใช้บนเว็บเผยแพร่พร้อมสัญญาอนุญาตของแต่ละชุดใน [assets/fonts](assets/fonts/)
+
+## ClawDeck Academy ภาษาไทย
+
+[Academy](academy.html) เป็นหลักสูตรเริ่มจากศูนย์ 8 บท มีตัวอย่างโจทย์คัดลอกได้ ผลที่ควรเห็น แบบฝึกหัดและเกณฑ์ตรวจสำเร็จ รวมโครงงานใช้ทีมสร้างคู่มือและเว็บ ภาพ QA ระบุวันที่/ข้อมูลสมมติ และแยก candidate Instructions fixes ออกจาก DMG dev.23 ที่เผยแพร่แล้ว [บันทึกงาน](docs/work/WORK-20261212-academy-th.md) ระบุผลตรวจและสิ่งที่ยังต้องทดลองกับคนจริง
