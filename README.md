@@ -37,10 +37,14 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 
 ดู [ขั้นตอนรุ่นปัจจุบัน](https://bbm-co-org.github.io/getClawDeck/download.html#create-workspace) และ [ขอบเขตการเผยแพร่](docs/work/WORK-20261213-public-dev30.md) คู่มือ/ภาพเดิมยังคงเลขรุ่นและวันที่เดิม
 
+## Public Preview dev.31
+
+ปรับเสถียรภาพคิว/การใช้งานพร้อมกัน การเข้าสู่ระบบและการเปลี่ยนรหัสผ่าน ปรับหน้าบทสนทนา/ขีดจำกัดบริการ/การอนุมัติให้ใช้หน้าตาเดียวกัน พร้อมจัดโครงสร้าง routing และ native relay ภายใน ยังคง official thClaws0.159.0 และขั้นสร้างทีมด้วย AI เดิม ภาพ Academy/dev30 คงที่มาเดิม ไม่อ้างว่าเป็นภาพใหม่ของdev31 ดู [บันทึกรุ่น](docs/work/WORK-20261213-public-dev31.md)
+
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
-- **แอป ClawDeck Public Preview 0.1.0-dev.30** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.30/ClawDeck-0.1.0-dev.30-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.30) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
+- **แอป ClawDeck Public Preview 0.1.0-dev.31** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.31/ClawDeck-0.1.0-dev.31-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.31) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
 - **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
 
 [ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/getClawDeck/download.html)
