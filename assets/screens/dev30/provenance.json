@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0-dev.30",
+  "source": "ee464a7beb3ae0a69d868b5902552d4209d8dfc0",
+  "captured_date": "2026-12-13",
+  "timezone": "Asia/Bangkok",
+  "viewport": {
+    "width": 1241,
+    "height": 719
+  },
+  "capture": "Unaltered Chrome JPEG screenshots of installed application modules on disposable HTTP fixture/accounts/data",
+  "live_inference": "One actual Antigravity CLI team draft, reviewed and explicitly created stopped; other images illustrate seeded UI without new inference",
+  "private_data": "No production workspace data, credentials or user history",
+  "assets": [
+    {
+      "file": "01-antigravity-settings.jpg",
+      "sha256": "527f0f61a3915e565973b95f052b97e8106c9e4edcd7fe34ab756ad2488f3d7d",
+      "bytes": 91413
+    },
+    {
+      "file": "01a-antigravity-provider.jpg",
+      "sha256": "97da92a5ddec3dbef1b54a088a34b7e25343c988f9a5cddec9d231908a3de2b1",
+      "bytes": 66911
+    },
+    {
+      "file": "02-create-goal.jpg",
+      "sha256": "2c7f3bbf5a2ebe34594bc6447323fc7b53a06953d869bb7533433bb7797fb5cb",
+      "bytes": 62490
+    },
+    {
+      "file": "03-review-team.jpg",
+      "sha256": "79bcc821c4901385229c04540915ef6e504db9ca4707390acf90d0c2e5d42c8f",
+      "bytes": 65319
+    },
+    {
+      "file": "04-created-team.jpg",
+      "sha256": "5eb082854c6a53250ab7e462c3c463ff3f7f92887b059a5c06a82bffa4f60a11",
+      "bytes": 40741
+    },
+    {
+      "file": "05-bot-model.jpg",
+      "sha256": "597860c5f6ff928d9c0bc913cdc593f8c0bff75ea2ddf792a81c1ebd0857df23",
+      "bytes": 47404
+    },
+    {
+      "file": "06-private-chat.jpg",
+      "sha256": "eca854dfc0ce91e8dd8227967ae8ec7ba4116ad8fbf60a217ae1563e592a97be",
+      "bytes": 39811
+    },
+    {
+      "file": "06b-private-composer.jpg",
+      "sha256": "1ee00a72fb9a2574e05f3a50e871c99872269f25dcfa1aa425db6490a5348fdc",
+      "bytes": 66565
+    },
+    {
+      "file": "07-working-group.jpg",
+      "sha256": "d7831a3516cbe5ec495ffaa356eb97785d2cce0d86e84c29d8c476b32a9e3cee",
+      "bytes": 51018
+    },
+    {
+      "file": "08-board.jpg",
+      "sha256": "c28965cc1e5bd0b30eeefd7f8fa99ca8fcb0935a59d3432f1e1f08eab6163ee4",
+      "bytes": 52977
+    },
+    {
+      "file": "09-instructions.jpg",
+      "sha256": "5db0bc0f5336badee69ef1a9eb586e39e4930c4b856f24d60004bd7f35a98781",
+      "bytes": 61210
+    }
+  ]
+}

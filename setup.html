@@ -1,55 +1,33 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="th">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2fbff">
-  <meta name="description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.24">
-  <meta property="og:title" content="ตั้งค่าทีมด้วย AI · ClawDeck">
-  <meta property="og:description" content="ใช้ Codex CLI ช่วยถามข้อมูล ร่าง Workspace Instructions, Soul และ Instructions แล้วตรวจแก้ก่อนสร้างพื้นที่ ใน Public Preview dev.24">
-  <meta property="og:image" content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp">
-  <title>ตั้งค่าทีมด้วย AI · ClawDeck</title>
-  <link rel="icon" type="image/png" href="assets/brand/clawdeck-logo-transparent.png">
-  <link rel="stylesheet" href="style.css?v=dev23-20261212">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f2fbff" name="theme-color"/>
+<meta content="สร้างทีม ClawDeck dev.30 ด้วยเป้าหมาย ตรวจร่างก่อนสร้าง และตั้ง Antigravity ให้ตัวช่วยกับบอต/Chief แยกตามพื้นที่" name="description"/>
+<meta content="ตั้งค่าทีมด้วย AI · ClawDeck" property="og:title"/>
+<meta content="สร้างทีม ClawDeck dev.30 ด้วยเป้าหมาย ตรวจร่างก่อนสร้าง และตั้ง Antigravity ให้ตัวช่วยกับบอต/Chief แยกตามพื้นที่" property="og:description"/>
+<meta content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp" property="og:image"/>
+<title>ตั้งค่าทีมด้วย AI · ClawDeck</title>
+<link href="assets/brand/clawdeck-logo-transparent.png" rel="icon" type="image/png"/>
+<link href="style.css?v=dev23-20261212" rel="stylesheet"/>
 </head>
 <body>
-  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
-  <header class="site-header">
-    <div class="frame header-inner">
-      <a class="brand" href="index.html" aria-label="ClawDeck หน้าแรก"><img src="assets/brand/clawdeck-logo-transparent.png" width="96" height="98" alt="ClawDeck"></a>
-      <nav aria-label="เมนูหลัก"><a href="index.html#features">ทำอะไรได้บ้าง</a><a href="workflows.html">เทมเพลต</a><a href="start.html">เริ่มงานแรก</a><a href="guide.html">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="credits.html">เครดิต</a><a href="download.html" class="nav-cta">ดาวน์โหลด</a></nav>
-    </div>
-  </header>
-
-  <main id="main" class="resource-page">
-    <div class="frame page-trail"><a href="index.html">หน้าแรก</a> / <a href="guide.html">คู่มือ</a> / ตั้งค่าทีมด้วย AI</div>
-    <section class="frame section setup-guide" aria-labelledby="setup-title">
-      <p class="eyebrow">สำหรับเจ้าของพื้นที่ · Public Preview dev.24</p>
-      <h1 class="page-title" id="setup-title">ตอบไม่กี่ข้อ<br>แล้วตรวจคำสั่งของทั้งทีม</h1>
-      <p>เริ่มจากต้นแบบที่มีบทบาทพร้อมอยู่แล้ว ให้ AI ถามสิ่งที่ยังขาด แล้วร่างคำสั่งร่วมของพื้นที่ บุคลิก (Soul) และหน้าที่ (Instructions) ของบอตทุกตัวให้คุณตรวจและแก้ก่อนบันทึก</p>
-      <p class="setup-availability"><strong>สถานะ 12 ธันวาคม 2026:</strong> รุ่นรวมฐาน Chief/คิวงานและตัวช่วย setup/แก้คำสั่งอยู่ใน <a href="download.html">DMG Public Preview dev.24</a> แล้ว ทดสอบเส้นทางนี้ด้วย Codex CLI ที่ล็อกอินจริงในรอบพัฒนาก่อนเผยแพร่ ผู้ใช้ต้องติดตั้ง CLI และตั้งค่าการเชื่อมต่อในพื้นที่ของตนเอง</p>
-      <p><strong>รุ่นล่าสุด dev.30:</strong> สร้างทีมได้โดยบอกงานแล้วให้ AI ร่างทันที ไม่ต้องเลือกต้นแบบก่อน ดู <a href="download.html#create-workspace">ขั้นตอนรุ่นปัจจุบัน</a> ขั้นตอนและภาพด้านล่างบันทึกจาก dev.24</p>
-      <h2 class="resource-subtitle">ตั้งค่าก่อนเริ่ม</h2>
-      <p>Owner เปิด <strong>จัดการพื้นที่ → การเชื่อมต่อ AI สำหรับตัวช่วย</strong> เลือก <strong>Codex CLI</strong> และโมเดล <code>default</code> แล้วบันทึก ต้องติดตั้ง CLI และล็อกอินบัญชีที่ใช้งานได้ในเครื่องก่อน การร่างใช้ quota/เครดิตตามบัญชีของ CLI ช่อง API key จะปิดเมื่อเลือก CLI การตั้งค่านี้เป็นของแต่ละพื้นที่และเปลี่ยนผู้ให้บริการได้</p>
-      <ol class="setup-steps">
-        <li><h2 class="resource-subtitle">เลือกต้นแบบและการเชื่อมต่อ</h2><p>กด <strong>สร้างพื้นที่ → เริ่มจากต้นแบบ</strong> เลือกทีม เช่น ทีมคอนเทนต์ธุรกิจเล็ก และเปิด <strong>ให้ AI ช่วยปรับคำสั่ง</strong> เลือกพื้นที่เดิมที่จะใช้เชื่อมต่อ ฟอร์มเริ่มจาก provider และโมเดลที่บันทึกไว้ของพื้นที่นั้น</p></li>
-        <li><h2 class="resource-subtitle">ตอบคำถามที่จำเป็น</h2><p>กด <strong>เตรียมคำถามจากต้นแบบ</strong> AI ถาม 1–3 ข้อ พร้อมตัวเลือกและตัวอย่าง ตอบเท่าที่รู้ หรือเลือก <strong>ยังไม่แน่ใจ ให้ AI เสนอ</strong> แล้วเติมข้อมูลเพิ่มเติมได้ ไม่ต้องเริ่มเขียน prompt เอง</p></li>
-        <li><h2 class="resource-subtitle">ตรวจคำสั่งร่วมและบอตทุกตัว</h2><p>กด <strong>ร่างคำสั่งจากคำตอบ</strong> อ่าน Workspace Instructions แล้วเปิดรายละเอียดของบอตแต่ละตัวเพื่อตรวจ Soul และ Instructions แยกดูข้อมูลที่คุณตอบ ข้อเสนอของ AI และข้อมูลที่ยังขาดก่อนนำไปใช้</p></li>
-        <li><h2 class="resource-subtitle">แก้ก่อนบันทึก</h2><p>แก้ข้อความในช่องได้ทุกส่วน เช่น วันส่งร่าง น้ำเสียง หรือเกณฑ์ตรวจงาน แล้วกด <strong>บันทึก</strong> เพื่อสร้างพื้นที่จากฉบับที่ตรวจแล้ว ขั้นถามและขั้นร่างยังไม่สร้างพื้นที่หรือเริ่มบอต คุณยังเลือกปิด AI เพื่อนำเข้าต้นแบบเดิมได้</p></li>
-      </ol>
-      <figure class="setup-shot"><a href="assets/screens/assistant-setup-reviewed.png"><img src="assets/screens/assistant-setup-reviewed.png" width="1440" height="1050" loading="lazy" alt="หน้าตรวจแก้ร่าง Workspace Instructions, Soul และ Instructions ของ Content Planner ก่อนบันทึก"></a><figcaption>ภาพจริงจากการทดสอบรุ่นพัฒนา ใช้ร้านกาแฟสมมติและพื้นที่ชั่วคราว กดภาพเพื่อดูขนาดเต็ม</figcaption></figure>
-      <h2 class="resource-subtitle">ปรับคำสั่งของพื้นที่และบอตเดิม</h2>
-      <p>เปิด <strong>AI ช่วยเขียนคำสั่ง</strong> จากเมนูพื้นที่ หรือกด <strong>ให้ AI ช่วยเขียน</strong> ข้างช่องคำสั่ง สนทนาเพื่อกระชับข้อความ ลดคำสั่งซ้ำ หรือเพิ่มเกณฑ์ตรวจงาน ดูร่าง เหตุผล และส่วนที่เปลี่ยนก่อนเลือกรับเป็นรายส่วน มีประวัติรุ่นและการย้อนกลับให้ตรวจได้ ผลตรวจความสอดคล้องของ AI ยังต้องให้คนพิจารณา</p>
-      <h2 class="resource-subtitle">สิ่งที่ทดสอบแล้ว</h2>
-      <p>วันที่ 12 ธันวาคม 2026 ใช้ Codex CLI login จริงผ่านหน้าจอ: ถาม 3 ข้อในประมาณ 12 วินาที ร่างคำสั่งพื้นที่พร้อม Soul/Instructions ครบ Planner, Writer และ Editor ในประมาณ 42 วินาที แก้ทั้งสามประเภทก่อนบันทึก แล้วอ่านกลับตรงกับฉบับที่ตรวจ ข้อมูลต้นทางไม่เปลี่ยนและบอตใหม่ยังหยุดอยู่ ระยะเวลานี้เป็นผลของตัวอย่างเดียว</p>
-      <p>ทดสอบ Codex CLI และ Claude Code login จริงสำหรับเขียนและปรับคำสั่งด้วย ส่วน CLI อื่นและ direct API มีขอบเขตการตรวจต่างกัน ยังไม่ได้ยืนยัน model ID เบื้องหลัง การคิดเงิน หรือคุณภาพของทุกต้นแบบ ดู <a href="docs/work/WORK-20261212-unified-preview-dev23.md">บันทึกการเผยแพร่และขอบเขตหลักฐาน</a></p>
-      <div class="actions"><a class="text-link" href="guide.html">กลับไปคู่มือ</a><a class="text-link" href="download.html">ดูรุ่นที่ดาวน์โหลดได้</a></div>
-    </section>
-  </main>
-
-  <footer class="frame site-footer">
-    <strong>ClawDeck Preview</strong>
-    <div><a href="start.html">เริ่มงานแรก</a><a href="#guide">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="download.html">ดาวน์โหลด</a><a href="credits.html">เทคโนโลยีและเครดิต</a><a href="https://github.com/BBM-Co-ORG/getClawDeck">Public repo</a><a rel="license" href="https://github.com/BBM-Co-ORG/getClawDeck/blob/main/LICENSE">Apache License 2.0</a></div>
-  </footer>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<header class="site-header">
+<div class="frame header-inner">
+<a aria-label="ClawDeck หน้าแรก" class="brand" href="index.html"><img alt="ClawDeck" height="98" src="assets/brand/clawdeck-logo-transparent.png" width="96"/></a>
+<nav aria-label="เมนูหลัก"><a href="index.html#features">ทำอะไรได้บ้าง</a><a href="workflows.html">เทมเพลต</a><a href="start.html">เริ่มงานแรก</a><a href="guide.html">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="credits.html">เครดิต</a><a class="nav-cta" href="download.html">ดาวน์โหลด</a></nav>
+</div>
+</header>
+<main class="resource-page" id="main">
+<div class="frame page-trail"><a href="index.html">หน้าแรก</a> / <a href="guide.html">คู่มือ</a> / ตั้งค่าทีมด้วย AI</div>
+<section aria-labelledby="setup-title" class="frame section setup-guide"><p class="eyebrow">สำหรับ Owner · Public Preview dev.30</p><h1 class="page-title" id="setup-title">บอกงาน ให้ AI ร่างทีม<br/>แล้วตรวจแก้ก่อนสร้าง</h1><p>เริ่มได้โดยไม่ต้องเลือกต้นแบบ แอปใช้การเชื่อมต่อ AI ที่ตั้งไว้ให้ ผู้ใช้ตรวจชื่อ บทบาท Soul และคำสั่งก่อนสร้างพื้นที่จริง</p><h2 class="resource-subtitle">1. ตั้ง AI ครั้งแรก</h2><p>Owner เปิด <strong>⋯ จัดการพื้นที่ → การเชื่อมต่อ AI สำหรับตัวช่วย</strong> เลือก <strong>Antigravity CLI</strong> และ model ID ที่ใช้ได้ แล้วบันทึก ต้องติดตั้งและล็อกอิน <code>agy</code> บน Mac ก่อน ช่อง API key ไม่ใช้กับ CLI ภาพใช้ <code>gemini-4-hydrogen-low</code> เป็นตัวอย่าง ไม่ได้แปลว่าทุกบัญชีมีโมเดลนี้ Codex CLI/Claude Code CLI หรือ provider อื่นยังเลือกได้</p><figure class="setup-shot"><a href="assets/screens/dev30/01a-antigravity-provider.jpg"><img alt="การเชื่อมต่อ Antigravity สำหรับตัวช่วย" height="719" loading="lazy" src="assets/screens/dev30/01a-antigravity-provider.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง ไม่แสดงข้อมูลบัญชีหรือ token จริง</figcaption></figure><h2 class="resource-subtitle">2. บอกงานและให้ AI ร่างทีม</h2><ol class="setup-steps"><li>กด <strong>สร้างพื้นที่</strong> แล้วกรอก <strong>อยากให้ทีมนี้ช่วยทำอะไร</strong> ระบุงาน กลุ่มเป้าหมายและข้อจำกัดที่รู้</li><li>อ่านชื่อ AI ที่แอปเลือกให้ กด <strong>ให้ AI ร่างทีม</strong> การร่างอาจใช้โควตาหรือเครดิต ยังไม่สร้างพื้นที่</li><li>ตรวจ <strong>Workspace Instructions</strong> ชื่อบอต Soul และหน้าที่ แยกค่าเริ่มต้นที่ AI เสนอออกจากข้อมูลจริง แก้ชื่อพื้นที่ แล้วกด <strong>สร้างพื้นที่</strong></li></ol><figure class="setup-shot"><a href="assets/screens/dev30/02-create-goal.jpg"><img alt="สร้างพื้นที่จากเป้าหมายโดยใช้การเชื่อมต่อที่ตั้งไว้" height="719" loading="lazy" src="assets/screens/dev30/02-create-goal.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง </figcaption></figure><figure class="setup-shot"><a href="assets/screens/dev30/03-review-team.jpg"><img alt="ตรวจและแก้คำสั่งร่วมกับบทบาทของทุกบอต" height="719" loading="lazy" src="assets/screens/dev30/03-review-team.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง ร่างทีมจาก Antigravity จริงหนึ่ง invocation</figcaption></figure><p>ถ้าต้องการต้นแบบ เปิด <strong>ตัวเลือกเพิ่มเติม</strong> เลือกทีมและโหมดนำเข้าได้ ถ้าจะสร้างเอง ปิด <strong>ให้ AI ช่วยปรับคำสั่ง</strong> ไม่บังคับให้ตอบคำถามหลายรอบ เปลี่ยนโจทย์/ต้นแบบ/Chief แล้วตรวจร่างใหม่ก่อนสร้าง</p><h2 class="resource-subtitle">3. ตั้งโมเดลให้ทีมใหม่ก่อนใช้งาน</h2><p>ทีมที่สร้างจากร่างยังหยุดอยู่ และไม่ได้คัดลอกคีย์ การเชื่อมต่อหรือสิทธิ์บอตจากต้นทาง Owner ต้องตั้งให้พื้นที่ใหม่ หากใช้ Antigravity ให้ติ๊ก <strong>เปิด Antigravity CLI ให้บอต/Chief ในพื้นที่นี้</strong> แล้วบันทึก เริ่มพื้นที่ด้วย Power จากนั้นเปิดปุ่มโมเดลของบอต เลือก <code>antigravity-cli/default</code> หรือโมเดลที่ตั้งไว้ กด <strong>บันทึกโมเดล</strong> ให้ครบทีม</p><figure class="setup-shot"><a href="assets/screens/dev30/01-antigravity-settings.jpg"><img alt="การเปิด Antigravity ให้บอตและ Chief เฉพาะพื้นที่" height="719" loading="lazy" src="assets/screens/dev30/01-antigravity-settings.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง ผู้ใช้บอตที่มีสิทธิ์ในพื้นที่จะใช้โควตาบัญชี CLI ผ่านบอตได้</figcaption></figure><figure class="setup-shot"><a href="assets/screens/dev30/05-bot-model.jpg"><img alt="เลือกโมเดลที่บอตจะใช้ทำงาน" height="719" loading="lazy" src="assets/screens/dev30/05-bot-model.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง รายการสำหรับแสดง UI บนข้อมูลทดลอง ไม่ใช่ผลทดสอบ login ใหม่</figcaption></figure><h2 class="resource-subtitle">ขอบเขตของการเชื่อมต่อ</h2><p>การตั้งตัวช่วยกับการเปิดให้บอตเป็นคนละการตั้งค่า และผูกแต่ละ workspace การสร้างพื้นที่ใหม่อาศัย AI ของพื้นที่เดิมเพื่อร่างข้อความได้ แต่ไม่สืบทอดคีย์/สิทธิ์บอต Antigravity ในรุ่นนี้ใช้ข้อความ ไม่เปิดเครื่องมือภายนอกของ CLI และไม่รับรองเพดาน output tokens หรือค่าใช้จ่าย การถอน checkbox ตัดการใช้ runtime ผ่านการอนุญาตนี้โดยคงประวัติเดิมไว้ CLI อาจเก็บประวัติของตนเองบนเครื่อง</p><h2 class="resource-subtitle">ปรับคำสั่งของพื้นที่และบอตเดิม</h2><p>เปิด <strong>AI ช่วยเขียนคำสั่ง</strong> จากเมนูพื้นที่ หรือ <strong>ให้ AI ช่วยเขียน</strong> ข้างช่องคำสั่ง เลือกส่วนที่จะปรับ ตรวจร่างและ diff แล้วบันทึกเฉพาะส่วนที่เลือก Memory ส่งเฉพาะรายการที่เลือกชัดเจน ไม่ดึงทุกแชต ใช้ประวัติรุ่นเมื่อจำเป็นต้องย้อนกลับ ผลตรวจ AI ไม่รับประกันว่าไม่มี conflict</p><figure class="setup-shot"><a href="assets/screens/dev30/09-instructions.jpg"><img alt="เลือกส่วนคำสั่งและเตรียมคำขอแก้" height="719" loading="lazy" src="assets/screens/dev30/09-instructions.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง ยังไม่ได้ส่งหรือบันทึกการเปลี่ยน</figcaption></figure><h2 class="resource-subtitle">ตรวจแล้วในรอบนี้</h2><p>13 ธันวาคม 2026: ใช้หน้าจอจาก installed dev.30/source ee464a7 กับบัญชีและข้อมูลชั่วคราว ตั้ง Antigravity จริง ร่างทีม 3 บอตหนึ่งครั้ง ตรวจร่างแล้วสร้างพื้นที่ที่ยังหยุดอยู่ ภาพกลุ่ม/Board/โมเดลใช้ข้อมูลเตรียมสำหรับอธิบาย UI ไม่ใช่ผลทดลองบทเรียนหรือการทำงานของผู้เรียน ไม่มีข้อมูล workspace จริงในภาพ ดู <a href="docs/work/WORK-20261213-academy-dev30.md">บันทึกขอบเขตและภาพ</a></p><p><a href="academy.html">เรียนต่อ Academy 8 บท</a> · <a href="guide.html">คู่มือตามงาน</a> · <a href="download.html">ดาวน์โหลด dev.30</a></p></section>
+</main>
+<footer class="frame site-footer">
+<strong>ClawDeck Preview</strong>
+<div><a href="start.html">เริ่มงานแรก</a><a href="guide.html">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="download.html">ดาวน์โหลด</a><a href="credits.html">เทคโนโลยีและเครดิต</a><a href="https://github.com/BBM-Co-ORG/getClawDeck">Public repo</a><a href="https://github.com/BBM-Co-ORG/getClawDeck/blob/main/LICENSE" rel="license">Apache License 2.0</a></div>
+</footer>
 </body>
 </html>
