@@ -1,0 +1,7 @@
+# Academy and Thai guide · dev.30
+
+Status: candidate. Updated setup/guide, Academy overview and8 chapters to Public Preview dev30. App sourceee464a7; installed modules and bundled no-cache Python served disposable QA data.11 original Chrome JPEG captures, dated13 December2026 Bangkok. Provenance: [screenshots](../../assets/screens/dev30/provenance.json).
+
+One real Antigravity CLI team-draft invocation; reviewed3 agents then explicitly created a stopped workspace through UI. Other images use seeded QA profiles/Board/group/available-model states; private chat composer was not sent. Images do not certify runtime, workflow success, provider availability in every account or human novice readiness. No production workspace/login/history/keys in screenshots. No production restart/configuration change. Prior dated samples and screenshots remain historical; new source summary is versioned separately.
+
+Local checks PASS: all17 HTML local paths/fragments/copy targets/unique IDs;11 JPEG decode/size/hash and private-data review;12 changed reading pages at390/768/1241 CSS pixels (36 checks), no horizontal overflow and one H1 each; chapter2 copy action returned success; no browser error logs. Screenshot/text self-review completed. Public deployment/source/image equality still pending. No application runtime changes or new release build needed. Independent human/novice/fresh-Mac acceptance NOT RUN.

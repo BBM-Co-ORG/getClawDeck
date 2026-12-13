@@ -1,86 +1,33 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="th">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2fbff">
-  <meta name="description" content="ภาพหน้าจอและคู่มือพื้นที่ บอต กลุ่มทำงาน บอร์ด และการตั้งค่า ClawDeck">
-  <meta property="og:title" content="คู่มือการใช้งาน · ClawDeck">
-  <meta property="og:description" content="ภาพหน้าจอและคู่มือพื้นที่ บอต กลุ่มทำงาน บอร์ด และการตั้งค่า ClawDeck">
-  <meta property="og:image" content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp">
-  <title>คู่มือการใช้งาน · ClawDeck</title>
-  <link rel="icon" type="image/png" href="assets/brand/clawdeck-logo-transparent.png">
-  <link rel="stylesheet" href="style.css?v=dev23-20261212">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f2fbff" name="theme-color"/>
+<meta content="ภาพหน้าจอและคู่มือพื้นที่ บอต กลุ่มทำงาน บอร์ด และการตั้งค่า ClawDeck" name="description"/>
+<meta content="คู่มือการใช้งาน · ClawDeck" property="og:title"/>
+<meta content="ภาพหน้าจอและคู่มือพื้นที่ บอต กลุ่มทำงาน บอร์ด และการตั้งค่า ClawDeck" property="og:description"/>
+<meta content="https://bbm-co-org.github.io/getClawDeck/assets/screens/01-bots.webp" property="og:image"/>
+<title>คู่มือการใช้งาน · ClawDeck</title>
+<link href="assets/brand/clawdeck-logo-transparent.png" rel="icon" type="image/png"/>
+<link href="style.css?v=dev23-20261212" rel="stylesheet"/>
 </head>
 <body>
-  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
-  <header class="site-header">
-    <div class="frame header-inner">
-      <a class="brand" href="index.html" aria-label="ClawDeck หน้าแรก"><img src="assets/brand/clawdeck-logo-transparent.png" width="96" height="98" alt="ClawDeck"></a>
-      <nav aria-label="เมนูหลัก"><a href="index.html#features">ทำอะไรได้บ้าง</a><a href="workflows.html">เทมเพลต</a><a href="start.html">เริ่มงานแรก</a><a href="guide.html" aria-current="page">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="credits.html">เครดิต</a><a href="download.html" class="nav-cta">ดาวน์โหลด</a></nav>
-    </div>
-  </header>
-
-  <main id="main" class="resource-page">
-    <div class="frame page-trail"><a href="index.html">หน้าแรก</a> / คู่มือการใช้งาน</div>
-    <section id="guide" class="frame section" aria-labelledby="guide-title">
-      <p class="setup-availability"><strong>เรียนจากศูนย์:</strong> <a href="academy.html">ClawDeck Academy — 8 บทพร้อมแบบฝึกหัดและโครงงานสร้างคู่มือ</a></p>
-      <div class="section-intro">
-        <h1 class="page-title" id="guide-title">คู่มือและหน้าจอตามงาน</h1>
-        <p>ภาพจากรุ่น <code>998c269</code> ใช้ข้อมูลสมมติ กดภาพเพื่อเปิดดูขนาดเต็ม</p>
-      </div>
-      <p class="setup-availability"><strong>ใหม่ใน Public Preview dev.23:</strong> <a href="setup.html">ให้ AI ช่วยถามข้อมูลและร่างคำสั่งของพื้นที่กับบอตครบทีม</a> ตรวจแก้ก่อนบันทึกได้ ฟีเจอร์นี้รวมใน DMG dev.23 แล้ว</p>
-      <p class="setup-availability"><strong>ฐานทำงานรวมใน dev.23:</strong> Chief ติดตามผลที่ผู้ช่วยส่งกลับและทำต่อจาก checkpoint ได้ มีคิวข้อความระหว่างทำงาน ปุ่มหยุด/จัดการคิวค้าง การตรวจรับฉบับงานปัจจุบัน และส่วนความคืบหน้า/หลักฐานที่เปิดดูแยกจากคำตอบ อ่าน <a href="docs/work/WORK-20261212-unified-preview-dev23.md">ขอบเขตและผลตรวจรุ่นรวม</a> ก่อนใช้กับงานจริง</p>
-      <div class="guide-layout">
-        <article class="guide-chapter">
-          <h2 class="resource-subtitle">1. สร้างพื้นที่และเลือกทีม</h2>
-          <p>กด <strong>สร้างพื้นที่</strong> แล้วเลือก <strong>เริ่มจากต้นแบบ</strong> นำเข้าเฉพาะทีมและบริบท หรือเพิ่มตัวอย่างงานด้วย ตรวจบรีฟและเปลี่ยนข้อมูลให้ตรงกับงานของคุณ</p>
-          <p>เมื่อพร้อมใช้บอตจริง เปิดเมนูพื้นที่ <strong>⋯ → ผู้ให้บริการและโมเดล</strong> ตั้งโมเดลของแต่ละบอต แล้วกด Power เพื่อเริ่มพื้นที่</p>
-          <a class="guide-shot template-shot" href="assets/screens/03-workspace-template.webp" aria-label="ดูหน้าตั้งต้นแบบพื้นที่ขนาดเต็ม"><img src="assets/screens/03-workspace-template.webp" alt="หน้าสร้างพื้นที่ เลือกทีมคอนเทนต์และโหมดทีมพร้อมตัวอย่างงาน" width="1360" height="900" loading="lazy"></a>
-        </article>
-        <article class="guide-chapter">
-          <h2 class="resource-subtitle">2. คุยกับ Chief แล้วเปิดกลุ่มทำงาน</h2>
-          <p>ส่งเป้าหมายพร้อมข้อมูลต้นทางและเกณฑ์ตรวจรับในแท็บ <strong>บอต</strong> ถ้าหลายคนต้องคุยร่วมกัน เปิด <strong>กลุ่มทำงาน → สร้างกลุ่ม</strong> เลือกผู้ร่วมงานและบอต แล้วใช้หัวข้อแยกงานแต่ละเรื่อง</p>
-          <a class="guide-shot" href="assets/screens/04-working-group.webp" aria-label="ดูกลุ่มทำงานขนาดเต็ม"><img src="assets/screens/04-working-group.webp" alt="กลุ่มวางแผนเปิดตัวเมล็ดกาแฟ มีคนและบอตหลายบทบาท พร้อมแผงงานและไฟล์" width="1360" height="900" loading="lazy"></a>
-        </article>
-        <article class="guide-chapter">
-          <h2 class="resource-subtitle">3. วางแผนและตรวจรับบนบอร์ด</h2>
-          <p>เลือกโครงการแล้วสร้างการ์ด หรือใช้ <strong>วางแผนโครงการ</strong> ให้ Chief เสนอรายการงาน ตรวจข้อเสนอก่อนสร้างการ์ด จากนั้นเลือกว่าจะให้บอตเริ่มงานไหน เมื่อได้ผลงานให้เปิดการ์ดเพื่อตรวจและขอแก้หรือรับงาน</p>
-          <a class="guide-shot" href="assets/screens/05-board.webp" aria-label="ดูบอร์ดงานขนาดเต็ม"><img src="assets/screens/05-board.webp" alt="บอร์ดงานของโครงการ มีการ์ดบรีฟ ร่างโพสต์ และตรวจข้อความ" width="1360" height="900" loading="lazy"></a>
-        </article>
-      </div>
-      <div class="guide-more">
-        <h2 class="resource-subtitle">ดูหน้าจอตามงานที่ต้องทำ</h2>
-        <details>
-          <summary>ตั้งนัดและงานประจำ</summary>
-          <p>เปิด <strong>งานตามเวลา</strong> เลือกบอต เวลา และเขตเวลา ตรวจรอบถัดไปก่อนปล่อยให้ทำงาน ใช้ปุ่มบนแถวเพื่อพักเฉพาะรายการ</p>
-          <a class="guide-shot" href="assets/screens/06-schedules.webp"><img src="assets/screens/06-schedules.webp" alt="รายการงานตามเวลาแบบครั้งเดียวและรายสัปดาห์" width="1360" height="900" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>ดู Token audit และให้สิทธิ์สมาชิก</summary>
-          <p>เปิด <strong>รายละเอียดการตอบ</strong> ใต้ข้อความเพื่อดูจำนวน token ตาม API call ถ้ามีรอบลองใหม่ ระบบจะแสดงแยกกัน เจ้าของระบบและผู้ดูแลพื้นที่ให้สิทธิ์สมาชิกได้จาก <strong>⋯ → สมาชิกพื้นที่นี้</strong></p>
-          <div class="example-shots">
-            <a class="guide-shot" href="assets/screens/02-token-audit.webp"><img src="assets/screens/02-token-audit.webp" alt="ตัวอย่าง Token audit แยกรอบตอบผิดรูปแบบและรอบลองใหม่" width="546" height="276" loading="lazy"></a>
-            <a class="guide-shot" href="assets/screens/07-workspace-members.webp"><img src="assets/screens/07-workspace-members.webp" alt="หน้าสมาชิกพื้นที่พร้อมสิทธิ์ดู Token audit" width="1360" height="900" loading="lazy"></a>
-          </div>
-        </details>
-        <details>
-          <summary>เก็บพื้นที่และกู้ประวัติ</summary>
-          <p>เปิดชื่อพื้นที่ด้านบนแล้วเลือก <strong>คลังพื้นที่ทำงาน</strong> เลือกเก็บได้หลายรายการ ประวัติยังเปิดอ่านได้ เมื่อกู้คืนให้เริ่มบอตใหม่เมื่อพร้อม</p>
-          <a class="guide-shot" href="assets/screens/08-workspace-archive.webp"><img src="assets/screens/08-workspace-archive.webp" alt="คลังพื้นที่ทำงานที่ค้นชื่อและเลือกเก็บหลายรายการได้" width="1360" height="900" loading="lazy"></a>
-        </details>
-        <details>
-          <summary>เปลี่ยนภาษาและโหมดหน้าจอ</summary>
-          <p>เปิดเมนูชื่อบัญชี เลือกไทยหรือ English และโหมดสว่าง มืด หรือตามระบบ ไอคอนดินสอข้างชื่อเปิดการแก้โปรไฟล์</p>
-          <a class="guide-shot" href="assets/screens/09-account-settings.webp"><img src="assets/screens/09-account-settings.webp" alt="เมนูตั้งค่าบัญชีพร้อมตัวเลือกภาษาและโหมดหน้าจอ" width="1360" height="900" loading="lazy"></a>
-        </details>
-      </div>
-    </section>
-
-  </main>
-  <footer class="frame site-footer">
-    <strong>ClawDeck Preview</strong>
-    <div><a href="start.html">เริ่มงานแรก</a><a href="#guide">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="download.html">ดาวน์โหลด</a><a href="credits.html">เทคโนโลยีและเครดิต</a><a href="https://github.com/BBM-Co-ORG/getClawDeck">Public repo</a><a rel="license" href="https://github.com/BBM-Co-ORG/getClawDeck/blob/main/LICENSE">Apache License 2.0</a></div>
-  </footer>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<header class="site-header">
+<div class="frame header-inner">
+<a aria-label="ClawDeck หน้าแรก" class="brand" href="index.html"><img alt="ClawDeck" height="98" src="assets/brand/clawdeck-logo-transparent.png" width="96"/></a>
+<nav aria-label="เมนูหลัก"><a href="index.html#features">ทำอะไรได้บ้าง</a><a href="workflows.html">เทมเพลต</a><a href="start.html">เริ่มงานแรก</a><a aria-current="page" href="guide.html">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="credits.html">เครดิต</a><a class="nav-cta" href="download.html">ดาวน์โหลด</a></nav>
+</div>
+</header>
+<main class="resource-page" id="main">
+<div class="frame page-trail"><a href="index.html">หน้าแรก</a> / คู่มือการใช้งาน</div>
+<section aria-labelledby="guide-title" class="frame section" id="guide"><p><a href="academy.html">ClawDeck Academy — 8 บทจากเริ่มต้นสู่โครงงาน</a></p><h1 class="page-title" id="guide-title">คู่มือและหน้าจอ dev.30</h1><p>ภาพวันที่ 13 ธันวาคม 2026 จากแอปที่ติดตั้ง source ee464a7 ใช้พื้นที่ QA/ข้อมูลสมมติ กดภาพเพื่อเปิดเต็ม ภาพแสดงตำแหน่งหน้าจอ ไม่ใช่การรับรองผลงาน AI หรือผลทดลองของผู้เริ่มต้น</p><h2 class="resource-subtitle">1. บอกงานแล้วสร้างทีม</h2><p>Owner กด <strong>สร้างพื้นที่</strong> บอกงานแล้วกด <strong>ให้ AI ร่างทีม</strong> แอปเลือกการเชื่อมต่อที่ตั้งไว้ให้ ตรวจแก้คำสั่งและบทบาทก่อน <strong>สร้างพื้นที่</strong> เลือกต้นแบบ/AI ใน <strong>ตัวเลือกเพิ่มเติม</strong> หรือปิด AI เพื่อสร้างเอง</p><figure class="setup-shot"><a href="assets/screens/dev30/02-create-goal.jpg"><img alt="สร้างพื้นที่จากงานที่อยากให้ทีมช่วย" height="719" loading="lazy" src="assets/screens/dev30/02-create-goal.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง </figcaption></figure><h2 class="resource-subtitle">2. ตั้ง Antigravity และโมเดลบอต</h2><p>Owner เปิด <strong>⋯ → การเชื่อมต่อ AI สำหรับตัวช่วย</strong> เลือก Antigravity CLI และโมเดลจากบัญชีที่ล็อกอินในเครื่อง หากจะใช้กับบอต/Chief ให้เปิด checkbox ของพื้นที่นี้แยกต่างหาก เริ่มพื้นที่แล้วเลือกโมเดลผ่านปุ่มโมเดลของบอตให้ครบ การสร้างทีมใหม่ไม่คัดลอกการเชื่อมต่อหรือสิทธิ์ ดู <a href="setup.html">ขั้นตอนพร้อมภาพทั้งหมด</a></p><figure class="setup-shot"><a href="assets/screens/dev30/01-antigravity-settings.jpg"><img alt="เปิดบัญชี CLI ให้ตัวช่วยและบอตตามพื้นที่" height="719" loading="lazy" src="assets/screens/dev30/01-antigravity-settings.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง </figcaption></figure><h2 class="resource-subtitle">3. เลือกแชตส่วนตัวหรือแชร์</h2><p>แชตเดิมในหน้า Bots ยังแชร์ตามสิทธิ์เดิม ใช้ <strong>แชตใหม่</strong> หรือ <strong>บทสนทนาส่วนตัวและที่แชร์</strong> เพื่อสร้างใหม่ ตรวจการมองเห็นและผู้เข้าร่วมก่อนส่งข้อมูล ค่าเริ่มต้นเป็นส่วนตัว ผู้ดูแลแอปไม่อ่าน private ผ่าน UI/API โดยอัตโนมัติ ผู้ดูแลเครื่องยังเข้าถึงไฟล์ตามสิทธิ์ OS</p><figure class="setup-shot"><a href="assets/screens/dev30/06-private-chat.jpg"><img alt="ตั้งชื่อและการมองเห็นของบทสนทนาใหม่" height="719" loading="lazy" src="assets/screens/dev30/06-private-chat.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง </figcaption></figure><h2 class="resource-subtitle">4. ทำงานร่วมในกลุ่ม</h2><p>เปิด <strong>กลุ่มทำงาน → สร้างกลุ่ม</strong> เลือกคนและบอตที่ต้องใช้ กำหนด Chief ของกลุ่มได้ Project จัดกลุ่มงานแต่ไม่เพิ่มสิทธิ์สมาชิกอัตโนมัติ ใช้หัวข้อแยกงานและ Project Library เพื่อตรึงไฟล์อ้างอิง อ่าน <a href="academy/04-shared-work.html">บทกลุ่ม/Library</a></p><figure class="setup-shot"><a href="assets/screens/dev30/07-working-group.jpg"><img alt="กลุ่ม Academy และสมาชิกที่เข้าร่วม" height="719" loading="lazy" src="assets/screens/dev30/07-working-group.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง ข้อความเตรียมเป็นข้อมูลตัวอย่าง ไม่ได้รัน workflow ใหม่</figcaption></figure><h2 class="resource-subtitle">5. ตรวจรับบน Board</h2><p>เลือก Project สร้างการ์ด กำหนดโจทย์/เกณฑ์ตรวจ ตรวจฉบับเต็มก่อนรับงาน ผลตรวจของบอตไม่ใช่การอนุมัติเผยแพร่ของคน dev.30 ตรวจ revision รายการ์ดสำหรับการแก้ทั่วไป ยังต้องอ่านฉบับล่าสุดเมื่อพบ conflict</p><figure class="setup-shot"><a href="assets/screens/dev30/08-board.jpg"><img alt="รายการงานฝึกบน Board" height="719" loading="lazy" src="assets/screens/dev30/08-board.jpg" width="1241"/></a><figcaption>หน้าจอ dev.30 จากแอปที่ติดตั้ง source ee464a7 วันที่ 13 ธันวาคม 2026 พื้นที่ QA และบัญชีทดลอง การ์ดเป็นข้อมูลตัวอย่าง ยังไม่ใช่ผลงานที่ตรวจรับแล้ว</figcaption></figure><h2 class="resource-subtitle">6. คิว งานอิสระ และ Stop</h2><p>บทสนทนาใหม่มีตัวเลือก <strong>งานอิสระ — ไม่ใช้ประวัติหรือ Memory เดิม</strong> สำหรับคำขอที่ไม่ต้องพึ่งกัน ขนานได้ภายใน capacity ไม่ใช่ทุกข้อความ การแก้ทิศทาง private Chief มีผลที่จุดตรวจถัดไป Stop ของงานแยกจาก Stop ทั้งพื้นที่ และไม่ย้อนผลภายนอกที่เกิดไปแล้ว ดู <a href="academy/07-recovery.html">ขั้นกู้สถานะ</a></p><h2 class="resource-subtitle">งานอื่นที่ใช้บ่อย</h2><ul><li><strong>งานตามเวลา:</strong> เลือกบอต เวลาและเขตเวลา ตรวจรอบถัดไปก่อนเปิดใช้งาน พักเฉพาะรายการได้</li><li><strong>รายละเอียดการตอบ:</strong> ดู usage และหลักฐานการใช้เครื่องมือที่มีจริง สำหรับ CLI จำนวน invocation ไม่รับรองจำนวน internal completions หรือ hard token/currency cap</li><li><strong>สมาชิก:</strong> เมนูพื้นที่ → สมาชิกพื้นที่ กำหนดสิทธิ์ตามงาน และตรวจสมาชิกคนของห้องทุกบทบาท</li><li><strong>เก็บพื้นที่:</strong> เปิดรายการพื้นที่ → คลังพื้นที่ทำงาน เก็บ/กู้คืนโดยรักษาประวัติ เริ่มบอตเมื่อพร้อม</li><li><strong>ภาษาและหน้าตา:</strong> เมนูบัญชี เลือกภาษาและโหมดสว่าง/มืด/ตามระบบ</li></ul></section>
+</main>
+<footer class="frame site-footer">
+<strong>ClawDeck Preview</strong>
+<div><a href="start.html">เริ่มงานแรก</a><a href="#guide">คู่มือ</a><a href="help.html">ช่วยเหลือ</a><a href="download.html">ดาวน์โหลด</a><a href="credits.html">เทคโนโลยีและเครดิต</a><a href="https://github.com/BBM-Co-ORG/getClawDeck">Public repo</a><a href="https://github.com/BBM-Co-ORG/getClawDeck/blob/main/LICENSE" rel="license">Apache License 2.0</a></div>
+</footer>
 </body>
 </html>
