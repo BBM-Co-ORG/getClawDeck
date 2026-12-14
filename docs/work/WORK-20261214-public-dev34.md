@@ -4,7 +4,7 @@
 
 Generic artifact.bundle packages2–20 exact same-project shared Library versions as deterministic ZIP_STORED with manifest/hash and separate Owner approval/execution. Client delivery is an example, not hardcoded file names or business workflow. Standard native unchanged; no private/room publication or external delivery. Existing policy/resource opt-ins remain unchanged/off on the real fixture baseline. No real-model/human/fresh-Mac/notarization/stable claim; dev30 Academy imagery retains provenance.
 
-Next: publish only after package/installed acceptance, verify anonymous DMG/checksum; merge Download and verify Pages/actual browser links/version/hash and layout.
+Delivery gates (completed; evidence below): publish only after package/installed acceptance, verify anonymous DMG/checksum; merge Download and verify Pages/actual browser links/version/hash and layout.
 
 App PR33/34 CI and611 bundled tests184.843s PASS; backup-copy947 rows/404 files and installed Owner/Member exact ZIP/browser download/member hashes/post-effect loss/no-replay reconciliation/data/seal PASS. Native/real opt-ins unchanged. Public prereleasev0.1.0-dev.34 draft=false, targetf26357df7656fc89dc369c7a3fc078c208ce77d6; anonymous DMG/SHA256SUMS roundtrip47678602bytes/hash9086883d…08563ed6 PASS.
 
