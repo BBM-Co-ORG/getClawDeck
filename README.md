@@ -37,14 +37,14 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 
 ดู [ขั้นตอนรุ่นปัจจุบัน](https://bbm-co-org.github.io/getClawDeck/download.html#create-workspace) และ [ขอบเขตการเผยแพร่](docs/work/WORK-20261213-public-dev30.md) คู่มือ/ภาพเดิมยังคงเลขรุ่นและวันที่เดิม
 
-## Public Preview dev.36
+## Public Preview dev.37
 
-เพิ่มปุ่มโหลดรายชื่อโมเดล ตัวเลือกโมเดล/ช่อง model ID และ Owner-only ทดสอบการเชื่อมต่อด้วยข้อความสั้นในหน้าตั้งค่า AI ใช้คีย์ที่บันทึกไว้ ไม่ส่งคำสั่งหรือแชตของพื้นที่ การทดสอบอาจใช้เครดิต/โควตา เมื่อผ่านแล้วบันทึกโมเดลที่เลือก คง Board ordering, Capability ZIP/Owner approval, Service policy และ official thClaws เดิม ภาพ Academy/dev30 คงที่มาและวันที่เดิม ดู [บันทึกรุ่น](docs/work/WORK-20261214-public-dev36.md)
+โหลด catalog จริงจาก Antigravity/OpenCode/Pi CLI ผ่านคำสั่งเฉพาะที่จำกัดเวลาและ config แยก ส่วน CLI อื่นระบุข้อจำกัด automatic discovery ชัดเจนและใช้ default/model ID เอง โหมด CLI ซ่อนช่องคีย์และอธิบายแหล่ง login/OAuth/API key แยกจาก workspace-provider keys ของ thClaws/Aider ผลทดสอบแสดงใกล้ปุ่มและอาจใช้เครดิต/โควตา คง Board, Capability และ Service policy เดิม ดู [บันทึกรุ่น](docs/work/WORK-20261214-public-dev37.md)
 
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
-- **แอป ClawDeck Public Preview 0.1.0-dev.36** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.36/ClawDeck-0.1.0-dev.36-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.36) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
+- **แอป ClawDeck Public Preview 0.1.0-dev.37** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.37/ClawDeck-0.1.0-dev.37-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.37) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
 - **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
 
 [ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/getClawDeck/download.html)
