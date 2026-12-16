@@ -37,7 +37,7 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 
 ดู [ขั้นตอนรุ่นปัจจุบัน](https://bbm-co-org.github.io/getClawDeck/download.html#create-workspace) และ [ขอบเขตการเผยแพร่](docs/work/WORK-20261213-public-dev30.md) คู่มือ/ภาพเดิมยังคงเลขรุ่นและวันที่เดิม
 
-## Public Preview dev.77
+## Public Preview dev.78
 
 เลือก Newsroom (AI/Hamster/Security) หรือ Reports ตอนสร้างพื้นที่ใหม่ ได้ทีม โครงการ กลุ่ม และนิยาม Workflow โดยไม่มี Run/กำหนดการ/คีย์/ประวัติติดไป สร้างได้โดยไม่ใช้ AI และยังเปิด AI เพื่อปรับคำสั่งก่อนสร้างได้
 
@@ -48,7 +48,7 @@ ClawDeck รวมแชตกับบอต กลุ่มทำงาน บ
 ## ดาวน์โหลดและติดตั้ง
 
 - **Public repo นี้** มีเว็บ เดโม และต้นแบบ [ดาวน์โหลด ZIP](https://github.com/BBM-Co-ORG/getClawDeck/archive/refs/heads/main.zip)
-- **แอป ClawDeck Public Preview 0.1.0-dev.77** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.77/ClawDeck-0.1.0-dev.77-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.77) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
+- **แอป ClawDeck Public Preview 0.1.0-dev.78** สำหรับ Mac Apple Silicon และ macOS 13 ขึ้นไป: [ดาวน์โหลด DMG](https://github.com/BBM-Co-ORG/getClawDeck/releases/download/v0.1.0-dev.78/ClawDeck-0.1.0-dev.78-Apple-Silicon.dmg) · [รายละเอียดรุ่นและ SHA-256](https://github.com/BBM-Co-ORG/getClawDeck/releases/tag/v0.1.0-dev.78) แพ็กเกจรวม Python แล้ว เปิดแอปที่พอร์ต `18801` ส่วนซอร์สและรุ่นพัฒนาล่าสุดอยู่ใน [repo สำหรับผู้ได้รับสิทธิ์ทดลอง](https://github.com/BBM-Co-ORG/clawdeck)
 - **thClaws** ใช้รันบอตและเครื่องมือ ดาวน์โหลด [thClaws 0.159.0 Universal สำหรับ macOS](https://github.com/thClaws/thClaws/releases/download/v0.159.0/thclaws-v0.159.0-universal-apple-darwin.dmg) และติดตั้งใน `/Applications`
 
 [ดูขั้นตอนติดตั้งและตั้งค่าโมเดล](https://bbm-co-org.github.io/getClawDeck/download.html)
@@ -84,3 +84,5 @@ ClawDeck ไม่ได้สร้างโมเดล AI เอง และ
 ## ClawDeck Academy ภาษาไทย
 
 [Academy](academy.html) เป็นหลักสูตรเริ่มจากศูนย์ 8 บท มีตัวอย่างโจทย์คัดลอกได้ ผลที่ควรเห็น แบบฝึกหัดและเกณฑ์ตรวจสำเร็จ รวมโครงงานใช้ทีมสร้างคู่มือและเว็บ ภาพ QA ระบุวันที่/ข้อมูลสมมติ และระบุการแก้ Instructions ที่รวมใน dev.24 แล้ว พร้อมรักษาวันที่/ข้อจำกัดของภาพและตัวอย่างเดิม [บันทึกงาน](docs/work/WORK-20261212-academy-th.md) ระบุผลตรวจและสิ่งที่ยังต้องทดลองกับคนจริง
+
+Newsroom/Reports templates are maintained in [templates/workspaces](templates/workspaces/README.md), downloaded as bounded data by dev.78+. They are not embedded in the app distribution. Existing workspaces are not overwritten by catalog refresh.
