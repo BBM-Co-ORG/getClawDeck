@@ -1,6 +1,6 @@
 # ClawDeck Templates · คลังต้นแบบและคำสั่งตัวอย่าง
 
-เลือกจุดเริ่มต้นที่เหมาะกับงาน ดาวน์โหลดไฟล์จากลิงก์ Raw หรือใช้ GitHub **Code → Download ZIP** เพื่อรับทั้งคลัง ข้อมูลทั้งหมดเป็นตัวอย่างสมมติ ไม่มีคีย์หรือบัญชีผู้ใช้
+เลือกจุดเริ่มต้นที่เหมาะกับงาน ดาวน์โหลดไฟล์จากลิงก์ Raw หรือใช้ GitHub **Code → Download ZIP** เพื่อรับทั้งคลัง ไม่มีคีย์หรือบัญชีผู้ใช้ ต้นแบบทีมเดิมมีข้อมูลสมมติ ส่วนต้นแบบ Workflow ใหม่เริ่มจากข้อมูลจริงที่ผู้ใช้ให้หรือเครื่องมือค้นได้
 
 | หมวด | ใช้เมื่อ | วิธีใช้ |
 | --- | --- | --- |
@@ -21,3 +21,5 @@ Workspace templates มีข้อมูลทีม/บริบทและ�
 - [prompts/index.json](prompts/index.json) — รายการคำสั่ง พร้อม `file` ชี้ไปไฟล์ Markdown ที่คัดลอกได้
 
 ทุก path อ้างอิงจากโฟลเดอร์ของ index ที่บรรจุมัน ไฟล์ Markdown และ JSON เป็นเนื้อหาสำหรับอ่านหรือนำเข้า ไม่มีคำสั่งติดตั้งหรือ execution hook ใน index แอป ClawDeck อ่านเฉพาะ collection/workspace schema ที่รองรับ ส่วน prompt เปิดอ่านและคัดลอกเอง
+
+ต้นแบบพื้นที่พร้อม Workflow: [Newsroom รวม AI News](workspaces/newsroom-workflows/) และ [Reports](workspaces/report-workflows/) ต้องใช้ dev.78+ ดู [รายการและความเข้ากันได้](workspaces/workflow-index.json) ทั้งสองอยู่ใน public repo แอปโหลดผ่านตัวอ่านกลาง ไม่ฝังใน distribution และไม่ส่งให้แอปเก่าผ่าน catalog เดิม

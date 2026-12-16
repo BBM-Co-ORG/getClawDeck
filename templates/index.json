@@ -13,6 +13,13 @@
       "title": "Prompt templates",
       "index": "prompts/index.json",
       "readme": "prompts/README.md"
+    },
+    {
+      "id": "workflow-workspaces",
+      "title": "Workspace templates with Workflows (dev.78+)",
+      "index": "workspaces/workflow-index.json",
+      "readme": "workspaces/README.md",
+      "minimum_app_version": "0.1.0-dev.78"
     }
   ]
 }

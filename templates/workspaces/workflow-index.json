@@ -1,0 +1,2700 @@
+{
+  "version": 1,
+  "minimum_app_version": "0.1.0-dev.78",
+  "delivery": "public-data-recipes",
+  "examples": [
+    {
+      "id": "newsroom-workflows",
+      "title": "Newsroom · ข่าวและสื่อ",
+      "title_en": "Newsroom · News and media",
+      "workflow_starter": {
+        "version": 1,
+        "projects": [
+          {
+            "project": "AI News",
+            "group": "AI News · Editorial",
+            "agents": [
+              "chief",
+              "ai",
+              "editor"
+            ],
+            "owner": "chief",
+            "coordinator": "chief",
+            "workflow": {
+              "name": "AI News · Agent MCP Research & Media",
+              "deliverables": [
+                {
+                  "columns": [],
+                  "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                  "format": "bundle",
+                  "id": "media_bundle",
+                  "kind": "media",
+                  "media_options": {
+                    "facebook": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "single",
+                      "video": "none"
+                    },
+                    "instagram": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "carousel",
+                      "video": "none"
+                    },
+                    "reels": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "shorts": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "tiktok": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    }
+                  },
+                  "producers": [
+                    "layouts",
+                    "render"
+                  ],
+                  "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                  "reviewable": true,
+                  "title": "ชุดผลงานสื่อ"
+                }
+              ],
+              "nodes": [
+                {
+                  "deps": [],
+                  "id": "research",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "hours": 24,
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "researcher": {
+                      "$agent": "ai"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "topic": "ai",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "research",
+                  "title": "ค้นและอ่านข่าวอัตโนมัติ"
+                },
+                {
+                  "deps": [
+                    "research"
+                  ],
+                  "id": "facts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "source": {
+                      "$step": "research"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "facts",
+                  "title": "ตรวจข้ออ้างกับหลักฐาน"
+                },
+                {
+                  "deps": [
+                    "facts"
+                  ],
+                  "id": "script",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "facts": {
+                      "$step": "facts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "script",
+                  "title": "เขียนสคริปต์และวางแผนสื่อ"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "images",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "images",
+                  "title": "สร้างภาพจริง"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "speech",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "speech",
+                  "title": "สร้างเสียงภาษาไทย"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "footage",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "footage",
+                  "title": "สร้างคลิปเคลื่อนไหวจริง"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "layouts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "layouts",
+                  "title": "จัดภาพตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "footage",
+                    "speech"
+                  ],
+                  "id": "render",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "footage": {
+                      "$step": "footage"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "speech": {
+                      "$step": "speech"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "render",
+                  "title": "จัดคลิปตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "layouts",
+                    "render"
+                  ],
+                  "id": "qa",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "ai"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "layouts": {
+                      "$step": "layouts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "render": {
+                      "$step": "render"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "qa",
+                  "title": "ตรวจและจัดชุดให้คนรีวิว"
+                },
+                {
+                  "assignee": "requester",
+                  "deps": [
+                    "qa"
+                  ],
+                  "id": "review",
+                  "kind": "review",
+                  "on_timeout": "hold",
+                  "parts": [
+                    {
+                      "id": "media_bundle",
+                      "nodes": [
+                        "layouts",
+                        "render"
+                      ],
+                      "title": "ชุดผลงานสื่อ"
+                    }
+                  ],
+                  "prompt": "ตรวจไฟล์จริง แหล่งข่าว เสียง ซับ และภาพแต่ละช่องทาง ไม่มีการเผยแพร่อัตโนมัติ",
+                  "title": "ตรวจภาพและคลิปจริง",
+                  "value": {
+                    "$step": "qa"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "project": "Hamster News",
+            "group": "Hamster News · Editorial",
+            "agents": [
+              "chief",
+              "hamster",
+              "editor"
+            ],
+            "owner": "chief",
+            "coordinator": "chief",
+            "workflow": {
+              "name": "HAMSTER News · Agent MCP Research & Media",
+              "deliverables": [
+                {
+                  "columns": [],
+                  "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                  "format": "bundle",
+                  "id": "media_bundle",
+                  "kind": "media",
+                  "media_options": {
+                    "facebook": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "single",
+                      "video": "none"
+                    },
+                    "instagram": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "carousel",
+                      "video": "none"
+                    },
+                    "reels": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "shorts": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "tiktok": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    }
+                  },
+                  "producers": [
+                    "layouts",
+                    "render"
+                  ],
+                  "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                  "reviewable": true,
+                  "title": "ชุดผลงานสื่อ"
+                }
+              ],
+              "nodes": [
+                {
+                  "deps": [],
+                  "id": "research",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "hours": 24,
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "researcher": {
+                      "$agent": "hamster"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "topic": "hamster",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "research",
+                  "title": "ค้นและอ่านข่าวอัตโนมัติ"
+                },
+                {
+                  "deps": [
+                    "research"
+                  ],
+                  "id": "facts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "source": {
+                      "$step": "research"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "facts",
+                  "title": "ตรวจข้ออ้างกับหลักฐาน"
+                },
+                {
+                  "deps": [
+                    "facts"
+                  ],
+                  "id": "script",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "facts": {
+                      "$step": "facts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "script",
+                  "title": "เขียนสคริปต์และวางแผนสื่อ"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "images",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "images",
+                  "title": "สร้างภาพจริง"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "speech",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "speech",
+                  "title": "สร้างเสียงภาษาไทย"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "footage",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "footage",
+                  "title": "สร้างคลิปเคลื่อนไหวจริง"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "layouts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "layouts",
+                  "title": "จัดภาพตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "footage",
+                    "speech"
+                  ],
+                  "id": "render",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "footage": {
+                      "$step": "footage"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "speech": {
+                      "$step": "speech"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "render",
+                  "title": "จัดคลิปตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "layouts",
+                    "render"
+                  ],
+                  "id": "qa",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "hamster"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "layouts": {
+                      "$step": "layouts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "render": {
+                      "$step": "render"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "qa",
+                  "title": "ตรวจและจัดชุดให้คนรีวิว"
+                },
+                {
+                  "assignee": "requester",
+                  "deps": [
+                    "qa"
+                  ],
+                  "id": "review",
+                  "kind": "review",
+                  "on_timeout": "hold",
+                  "parts": [
+                    {
+                      "id": "media_bundle",
+                      "nodes": [
+                        "layouts",
+                        "render"
+                      ],
+                      "title": "ชุดผลงานสื่อ"
+                    }
+                  ],
+                  "prompt": "ตรวจไฟล์จริง แหล่งข่าว เสียง ซับ และภาพแต่ละช่องทาง ไม่มีการเผยแพร่อัตโนมัติ",
+                  "title": "ตรวจภาพและคลิปจริง",
+                  "value": {
+                    "$step": "qa"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "project": "Security News",
+            "group": "Security News · Editorial",
+            "agents": [
+              "chief",
+              "security",
+              "editor"
+            ],
+            "owner": "chief",
+            "coordinator": "chief",
+            "workflow": {
+              "name": "SECURITY News · Agent MCP Research & Media",
+              "deliverables": [
+                {
+                  "columns": [],
+                  "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                  "format": "bundle",
+                  "id": "media_bundle",
+                  "kind": "media",
+                  "media_options": {
+                    "facebook": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "single",
+                      "video": "none"
+                    },
+                    "instagram": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "carousel",
+                      "video": "none"
+                    },
+                    "reels": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "shorts": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    },
+                    "tiktok": {
+                      "count": 5,
+                      "hook": "",
+                      "images": "none",
+                      "video": "shared"
+                    }
+                  },
+                  "producers": [
+                    "layouts",
+                    "render"
+                  ],
+                  "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                  "reviewable": true,
+                  "title": "ชุดผลงานสื่อ"
+                }
+              ],
+              "nodes": [
+                {
+                  "deps": [],
+                  "id": "research",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "hours": 24,
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "researcher": {
+                      "$agent": "security"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "topic": "security",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "research",
+                  "title": "ค้นและอ่านข่าวอัตโนมัติ"
+                },
+                {
+                  "deps": [
+                    "research"
+                  ],
+                  "id": "facts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "source": {
+                      "$step": "research"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "facts",
+                  "title": "ตรวจข้ออ้างกับหลักฐาน"
+                },
+                {
+                  "deps": [
+                    "facts"
+                  ],
+                  "id": "script",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "facts": {
+                      "$step": "facts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "script",
+                  "title": "เขียนสคริปต์และวางแผนสื่อ"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "images",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "images",
+                  "title": "สร้างภาพจริง"
+                },
+                {
+                  "deps": [
+                    "script"
+                  ],
+                  "id": "speech",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "script": {
+                      "$step": "script"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "speech",
+                  "title": "สร้างเสียงภาษาไทย"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "footage",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "footage",
+                  "title": "สร้างคลิปเคลื่อนไหวจริง"
+                },
+                {
+                  "deps": [
+                    "images"
+                  ],
+                  "id": "layouts",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "images": {
+                      "$step": "images"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "layouts",
+                  "title": "จัดภาพตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "footage",
+                    "speech"
+                  ],
+                  "id": "render",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [
+                      {
+                        "columns": [],
+                        "criteria": "ตรวจเนื้อหา ภาพ เสียง ซับ และความถูกต้องก่อนนำไปใช้",
+                        "format": "bundle",
+                        "id": "media_bundle",
+                        "kind": "media",
+                        "media_options": {
+                          "facebook": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "single",
+                            "video": "none"
+                          },
+                          "instagram": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "carousel",
+                            "video": "none"
+                          },
+                          "reels": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "shorts": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          },
+                          "tiktok": {
+                            "count": 5,
+                            "hook": "",
+                            "images": "none",
+                            "video": "shared"
+                          }
+                        },
+                        "producers": [
+                          "layouts",
+                          "render"
+                        ],
+                        "requirements": "สร้างเฉพาะรูปแบบสื่อและช่องทางที่เลือกไว้",
+                        "reviewable": true,
+                        "title": "ชุดผลงานสื่อ"
+                      }
+                    ],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "footage": {
+                      "$step": "footage"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "speech": {
+                      "$step": "speech"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "render",
+                  "title": "จัดคลิปตามรูปแบบช่องทาง"
+                },
+                {
+                  "deps": [
+                    "layouts",
+                    "render"
+                  ],
+                  "id": "qa",
+                  "inputs": {
+                    "agent": {
+                      "$agent": "security"
+                    },
+                    "caption_size": 68,
+                    "deliverable_requirements": [],
+                    "editorial_brief": "One coherent news story. Use verified sources and publication dates. Explain why the story matters, give the actual evidence, distinguish uncertainty and practical suggestions. Never invent metrics, documentary images or approval. Keep a consistent voice throughout the complete narration and restrained graphics.",
+                    "execution_mode": "agent_mcp",
+                    "layouts": {
+                      "$step": "layouts"
+                    },
+                    "media_provider": "kie",
+                    "narration_mode": "continuous_v1",
+                    "platform_outputs": {
+                      "facebook": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "single",
+                        "video": "none"
+                      },
+                      "instagram": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "carousel",
+                        "video": "none"
+                      },
+                      "reels": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "shorts": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      },
+                      "tiktok": {
+                        "count": 5,
+                        "hook": "",
+                        "images": "none",
+                        "video": "shared"
+                      }
+                    },
+                    "production_profile": {
+                      "image_model": "flux-2/pro-text-to-image",
+                      "provider": "kie",
+                      "style": {
+                        "id": "editorial",
+                        "prompt": "Clean editorial illustration, restrained color, readable composition, no embedded lettering.",
+                        "version": 1
+                      },
+                      "version": 1,
+                      "video_model": "kling/v2-5-turbo-image-to-video-pro"
+                    },
+                    "quality_profile": "newsroom_v2",
+                    "render": {
+                      "$step": "render"
+                    },
+                    "style": "editorial",
+                    "style_notes": "",
+                    "visual_story": "none"
+                  },
+                  "kind": "service",
+                  "service": "qa",
+                  "title": "ตรวจและจัดชุดให้คนรีวิว"
+                },
+                {
+                  "assignee": "requester",
+                  "deps": [
+                    "qa"
+                  ],
+                  "id": "review",
+                  "kind": "review",
+                  "on_timeout": "hold",
+                  "parts": [
+                    {
+                      "id": "media_bundle",
+                      "nodes": [
+                        "layouts",
+                        "render"
+                      ],
+                      "title": "ชุดผลงานสื่อ"
+                    }
+                  ],
+                  "prompt": "ตรวจไฟล์จริง แหล่งข่าว เสียง ซับ และภาพแต่ละช่องทาง ไม่มีการเผยแพร่อัตโนมัติ",
+                  "title": "ตรวจภาพและคลิปจริง",
+                  "value": {
+                    "$step": "qa"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "quality_revision": 1,
+      "mode": "live",
+      "runtime": "thclaws",
+      "description": "ทีมข่าว 5 บอต พร้อม 3 โครงการ กลุ่มทำงาน และ Workflow ค้นข่าว–สร้างสื่อ–รอคนตรวจ ตั้งการเชื่อมต่อก่อนใช้ ไม่มีงานหรือกำหนดการเริ่มอัตโนมัติ",
+      "description_en": "Five bots with AI, Hamster and Security projects, groups and research-to-media review workflows. Configure connections before use. No runs or schedules start automatically.",
+      "context": "ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน",
+      "agents": [
+        {
+          "id": "chief",
+          "name": "Newsroom Chief",
+          "identity": "ผู้ประสานงานทีมข่าว",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ประสานเป้าหมายและติดตามงาน ชี้สิ่งที่ผู้ใช้ต้องตั้งค่าหรือตัดสินใจ ไม่อ้างว่าค้นข่าวหรือสร้างไฟล์แล้วโดยไม่มี receipt ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "ai",
+          "name": "AI Researcher",
+          "identity": "ผู้ค้นและตรวจหลักฐานข่าว AI",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ค้นข่าว AI จากแหล่งปฐมภูมิที่เครื่องมืออ่านจริง ตรวจวันเผยแพร่และขอบเขตผลวิจัย ไม่ใช้ usage เป็นหลักฐาน productivity ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "hamster",
+          "name": "Hamster Researcher",
+          "identity": "ผู้ค้นข่าวและความรู้แฮมสเตอร์",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ใช้แหล่งสัตวแพทย์หรืองานวิจัยเมื่อเป็นสุขภาพ แยกข่าว งานวิจัย และประสบการณ์ ไม่วินิจฉัยหรือให้ยา ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "security",
+          "name": "Security Researcher",
+          "identity": "ผู้ค้นข่าวความปลอดภัย",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ตรวจ vendor advisory, CVE, เวอร์ชัน และวันเผยแพร่ อธิบายผลกระทบ/การป้องกัน ไม่สร้างข่าวโจมตีหรือคำแนะนำอันตราย ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "editor",
+          "name": "News Editor",
+          "identity": "ผู้ตรวจบทและสื่อ",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ตรวจความเกี่ยวข้องของบท เสียง ภาพ ซับ และจังหวะตัดต่อ เทียบข้ออ้างกับแหล่ง ขอแก้เฉพาะส่วนที่ผิด ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        }
+      ],
+      "rooms": [],
+      "prompts": [],
+      "minimum_app_version": "0.1.0-dev.78",
+      "file": "newsroom-workflows/template.json",
+      "readme": "newsroom-workflows/README.md"
+    },
+    {
+      "id": "report-workflows",
+      "title": "Reports · รายงานและตาราง",
+      "title_en": "Reports · Documents and tables",
+      "workflow_starter": {
+        "version": 1,
+        "projects": [
+          {
+            "project": "Reports · รายงาน",
+            "group": "Reports · ตรวจและปรับแก้",
+            "agents": [
+              "chief",
+              "analyst",
+              "reviewer"
+            ],
+            "owner": "chief",
+            "coordinator": "chief",
+            "workflow": {
+              "name": "Reports · รายงานและตารางพร้อมตรวจ",
+              "deliverables": [
+                {
+                  "columns": [],
+                  "criteria": "ตัวเลขตรงต้นทาง ข้อเสนอทำตามและวัดผลได้",
+                  "format": "markdown",
+                  "id": "summary",
+                  "kind": "document",
+                  "producers": [
+                    "summary"
+                  ],
+                  "requirements": "ใช้ข้อมูลจริงและแยกข้อเสนอออกจากผลที่เกิดแล้ว",
+                  "reviewable": true,
+                  "title": "สรุปผลและข้อเสนอแนะ"
+                },
+                {
+                  "columns": [
+                    "รายการ",
+                    "ผลปัจจุบัน",
+                    "เป้าหมาย",
+                    "หมายเหตุ"
+                  ],
+                  "criteria": "คอลัมน์ครบและไม่แต่งตัวเลข",
+                  "format": "markdown",
+                  "id": "table",
+                  "kind": "table",
+                  "producers": [
+                    "table"
+                  ],
+                  "requirements": "ใช้ข้อมูลเดียวกับรายงาน ค่าขาดต้องระบุ",
+                  "reviewable": true,
+                  "title": "ตารางสรุปผลการทำงาน"
+                }
+              ],
+              "nodes": [
+                {
+                  "assignee": "requester",
+                  "deps": [],
+                  "id": "source",
+                  "kind": "input",
+                  "on_timeout": "hold",
+                  "prompt": "วางข้อมูลจริง พร้อมช่วงเวลาและแหล่งที่มา ไม่ใส่คีย์หรือข้อมูลส่วนตัวที่ไม่จำเป็น ถ้าข้อมูลขาดให้ระบุว่ายังไม่ทราบ",
+                  "title": "รับข้อมูลสำหรับรายงาน"
+                },
+                {
+                  "bot": {
+                    "$agent": "analyst"
+                  },
+                  "brief": "เขียนรายงานภาษาไทยจากข้อมูลที่ให้เท่านั้น แยกข้อเท็จจริง ข้อมูลขาด และข้อเสนอ ระบุสิ่งที่ควรทำ ผู้รับผิดชอบที่เสนอ วิธีวัดผล และสมมติฐาน ห้ามแต่งผลลัพธ์หรือกำหนดเวลาเอง แยกเปอร์เซ็นต์ออกจากจุดเปอร์เซ็นต์\n{{step.source.response}}",
+                  "deps": [
+                    "source"
+                  ],
+                  "execution": {
+                    "runner": "bot"
+                  },
+                  "id": "summary",
+                  "kind": "task",
+                  "title": "สรุปผลและข้อเสนอแนะ"
+                },
+                {
+                  "bot": {
+                    "$agent": "analyst"
+                  },
+                  "brief": "ส่ง Markdown table คอลัมน์ รายการ, ผลปัจจุบัน, เป้าหมาย, หมายเหตุ จากข้อมูลนี้เท่านั้น ค่าที่ไม่ทราบเขียนว่ายังไม่ทราบ ไม่เติม KPI ตัวอย่างหรืออ้างว่าเป็นผลจริง\n{{step.source.response}}",
+                  "deps": [
+                    "source"
+                  ],
+                  "execution": {
+                    "runner": "bot"
+                  },
+                  "id": "table",
+                  "kind": "task",
+                  "title": "ตารางสรุปผลการทำงาน"
+                },
+                {
+                  "bot": {
+                    "$agent": "reviewer"
+                  },
+                  "brief": "ตรวจรายงานและตารางกับข้อมูลจริง ชี้ตัวเลข/ข้ออ้างที่ไม่รองรับ ตรวจหน่วยและเปอร์เซ็นต์ คำตอบคุณไม่ใช่การอนุมัติของคน\nSOURCE {{step.source.response}}\nREPORT {{step.summary.answer}}\nTABLE {{step.table.answer}}",
+                  "deps": [
+                    "summary",
+                    "table"
+                  ],
+                  "execution": {
+                    "runner": "bot"
+                  },
+                  "id": "check",
+                  "kind": "task",
+                  "title": "ตรวจความสอดคล้องของรายงาน"
+                },
+                {
+                  "assignee": "requester",
+                  "deps": [
+                    "check"
+                  ],
+                  "id": "review",
+                  "kind": "review",
+                  "on_timeout": "hold",
+                  "parts": [
+                    {
+                      "id": "summary",
+                      "nodes": [
+                        "summary"
+                      ],
+                      "title": "สรุปผลและข้อเสนอแนะ"
+                    },
+                    {
+                      "id": "table",
+                      "nodes": [
+                        "table"
+                      ],
+                      "title": "ตารางสรุปผลการทำงาน"
+                    }
+                  ],
+                  "prompt": "ตรวจสรุปและตาราง ขอแก้เฉพาะส่วน หรืออนุมัติรุ่นนี้ ไม่มีการเผยแพร่",
+                  "title": "ตรวจรายงานก่อนนำไปใช้"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "quality_revision": 1,
+      "mode": "live",
+      "runtime": "thclaws",
+      "description": "ทีมรายงาน 3 บอต พร้อมโครงการ กลุ่มทำงาน และ Workflow รับข้อมูล–สรุป/ทำตาราง–ตรวจ–รอคนอนุมัติ ไม่มีตัวเลขสมมติหรือผลงานเก่าติดมาด้วย",
+      "description_en": "Three bots with a project, group and workflow for input, summary/table, quality checks and human review. No fictional metrics or old outputs are imported.",
+      "context": "ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน",
+      "agents": [
+        {
+          "id": "chief",
+          "name": "Report Chief",
+          "identity": "ผู้ประสานงานรายงาน",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ช่วยกำหนดแหล่งข้อมูล ช่วงเวลา และเกณฑ์รับงาน ขอข้อมูลที่ขาด ไม่ตั้ง KPI หรือนโยบายแทนผู้ใช้ ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "analyst",
+          "name": "Report Analyst",
+          "identity": "ผู้วิเคราะห์และเขียนรายงาน",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "คำนวณจากข้อมูลต้นทาง ตรวจหน่วยและจุดเปอร์เซ็นต์ ข้อเสนอระบุสิ่งที่ต้องทำและวิธีวัดผลโดยไม่แต่งผลที่ยังไม่เกิด ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        },
+        {
+          "id": "reviewer",
+          "name": "Report Reviewer",
+          "identity": "ผู้ตรวจความสอดคล้อง",
+          "personality": "ชัดเจน รอบคอบ และอิงหลักฐาน",
+          "instruction": "ตรวจรายงานทั้งฉบับรวมตารางและท้ายรายงาน แยกความจริงกับข้อเสนอ ตรวจข้อคำนวณและสมมติฐาน ใช้เฉพาะข้อมูลจริงหรือแหล่งที่เครื่องมืออ่านได้ แยกข้อเท็จจริง ข้อเสนอ และสิ่งที่ยังไม่ทราบ ไม่คัดลอก credentials ไม่เริ่มงานหรือเผยแพร่โดยไม่มีคำสั่ง เก็บรุ่นเดิมเมื่อขอแก้และใช้ส่วนที่ผ่านต่อ การตรวจโดยบอตไม่ใช่การอนุมัติของคน"
+        }
+      ],
+      "rooms": [],
+      "prompts": [],
+      "minimum_app_version": "0.1.0-dev.78",
+      "file": "report-workflows/template.json",
+      "readme": "report-workflows/README.md"
+    }
+  ]
+}
